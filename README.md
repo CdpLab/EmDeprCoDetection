@@ -11,10 +11,10 @@ Recognizing emotional states and detecting depression play a critical role in ps
 ![Architecture](assets/图1.jpg)
 
 Feature Extractors
-![Architecture](assets/图2.jpg)
+![Architecture](assets/2.png)
 
 Task-specific SFDA
-![Architecture](assets/图3.jpg)
+![Architecture](assets/3.png)
 
 
 
